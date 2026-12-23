@@ -1,0 +1,34 @@
+# Python caches & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# PyInstaller & Inno Setup build outputs
+build/
+dist/
+*.spec
+*.exe
+
+# Local SQLite databases & caches
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
